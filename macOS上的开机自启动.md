@@ -1,5 +1,3 @@
-# macOS上的开机自启动
-
 ## 用来干啥？
 
 这份 Wiki 主要说明如何通过 macOS 上的 Daemon 管理程序[`launchctl`](https://en.wikipedia.org/wiki/Launchd)（类似于 Linux 系统中的`systemctl`）来运行`cqu-de`。可以满足**后台静默运行**和**开机自启动**的需求。
