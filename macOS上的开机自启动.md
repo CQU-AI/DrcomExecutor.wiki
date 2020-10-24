@@ -57,7 +57,7 @@ Property List 文件中提供了 launchctl 需要知道的有关 cqu-de 的信�
 
 如果需要暂时停止`cqu-de`可以使用`launchctl stop cqu-de`命令。需要开启时再使用`launchctl start cqu-de`开启。
 
-3. 取消服务
+### 3. 取消服务
 
 如果你不想用了，可以通过以下操作取消服务：
 
